@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exact-numerics"
+version = "0.1.6"
+description = "Bit-Exact IEEE-754 Verification, ED10 Monotone Abstract Domains, Reduction-Tree Sharpness, Gauge-Breaking Decision Stability & LightGBM-Free Ensemble Verification"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Phoenix"}]
+dependencies = ["numpy>=1.24", "verification-kernel>=0.1.6,<0.2"]
+
+[project.optional-dependencies]
+symbolic = ["scipy>=1.11", "sympy>=1.12"]
+lightgbm = ["lightgbm>=4.0"]
+win64-exp32 = []
+
+[project.scripts]
+exact-numerics = "exact_numerics.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/exact-numerics"
+Repository = "https://github.com/OperatorPhoenix/exact-numerics"
+Issues = "https://github.com/OperatorPhoenix/exact-numerics/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

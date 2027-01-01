@@ -1,0 +1,29 @@
+name = "exact-numerics"
+version = "0.1.6"
+defaultTargets = ["ExactNumerics"]
+
+[leanOptions]
+weak.linter.unusedVariables = false
+weak.linter.unusedSimpArgs = false
+weak.linter.unusedSectionVars = false
+weak.linter.unnecessarySimpa = false
+weak.linter.style.longLine = false
+weak.linter.style.docString = false
+weak.linter.style.commandStart = false
+weak.linter.unreachableTactic = false
+weak.linter.unusedTactic = false
+weak.linter.style.cases = false
+weak.linter.style.induction = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.32.1"
+
+[[require]]
+name = "verification-kernel"
+git = "https://github.com/OperatorPhoenix/verification-kernel.git"
+rev = "2f642f4fa5e81e873d0d80839e2ce054700ce51d"
+
+[[lean_lib]]
+name = "ExactNumerics"

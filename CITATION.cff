@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'Exact Numerics (exact-numerics): Hardware-Invariant IEEE-754 Reduction Trees, Galois Abstract
+  Domains, and Digest-Bound Tree Covers'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/exact-numerics
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/exact-numerics/blob/main/LICENSE
+abstract: Standalone Lean 4 and Python computer-arithmetic verifier proving zero-gap reduction-tree error
+  bounds, FMA and parenthesization fracture witnesses, raw-word bfloat16 six-semantic collapse audits,
+  signed-rank binary32 Galois octagon/DBM domains, and cryptographic model-digest tree-ensemble checkpoints.
+keywords:
+- exact-numerics
+- ieee-754
+- bfloat16
+- abstract-interpretation
+- octagon-domain
+- tree-ensembles
+- lean4
+references:
+- type: report
+  title: 'P05A: Fail-Closed Exact Numerical Verification'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P05A_exact_numerical_verification.md
